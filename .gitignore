@@ -1,0 +1,57 @@
+
+# Video recordings - keep locally
+*.mp4
+*.mkv
+*.mov
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+~$*
+*.old
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Power BI temporary files
+*.pbit
+*.pbix.autosave
+
+# Working and intermediate datasets
+02_Cleaned_Data/Working_Files/
+
+# Sensitive raw datasets
+01_Raw_Data/Finance/creditcard.csv
+01_Raw_Data/Supply_Chain/DataCoSupplyChainDataset.csv
+
+# Large profiling investigation files
+02_Cleaned_Data/Profiling_Reports/online_retail_II_cross_sheet_frequency_validation.csv
+02_Cleaned_Data/Profiling_Reports/online_retail_II_invalid_value_investigation.csv
+
+# Windows and system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+
+# Exclude raw dataset files
+01_Raw_Data/**/*.csv
+01_Raw_Data/**/*.xlsx
+01_Raw_Data/**/*.xls
+01_Raw_Data/**/*.zip
+
+# Exclude intermediate profiling reports
+02_Cleaned_Data/Profiling_Reports/
+
+# Exclude intermediate planning and analysis exports
+03_Data_Analysis/Planning_Reports/
+
+# Exclude old duplicate retail dashboard
+04_Data_Visualization/01_Retail_Analytics/PowerBI/NEXUS_360.pbix
+
+# Exclude temporary root-level PBIX
+/NEXUS_360.pbix

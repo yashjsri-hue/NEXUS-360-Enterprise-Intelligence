@@ -1,0 +1,323 @@
+NEXUS 360 — ENTERPRISE INTELLIGENCE, PREDICTIVE ANALYTICS & DECISION OPTIMIZATION
+
+PROJECT PRESENTATION SCRIPT
+
+==================================================
+
+1. INTRODUCTION
+
+Hello everyone.
+
+Today, I am going to present my project called NEXUS 360 — Enterprise Intelligence, Predictive Analytics and Decision Optimization.
+
+WHAT IS THIS PROJECT?
+
+NEXUS 360 is a real-world data analytics project. It focuses on four different business areas: Retail, Supply Chain, Credit Card Fraud and Bank Marketing.
+
+WHERE IS IT USED?
+
+These types of analytics are useful in retail companies, logistics businesses, banks and financial institutions.
+
+WHY DID I CREATE THIS PROJECT?
+
+The main purpose is to understand business problems, analyze data, identify important patterns and provide useful recommendations.
+
+HOW DID I CREATE IT?
+
+I followed five main activities: data collection, data cleaning, data validation, data analysis and dashboard development.
+
+I used Python, SQL, Excel and Power BI during the project.
+
+I created five separate Power BI files. Four files cover individual business domains, and the fifth file combines their important results into one enterprise dashboard.
+
+Overall, the project contains 24 KPIs and 19 analytical charts.
+
+Now, let me explain each dashboard.
+
+==================================================
+
+2. DASHBOARD 1 — RETAIL ANALYTICS
+
+Our first dashboard is Retail Analytics.
+
+BUSINESS DOMAIN:
+Retail and E-commerce.
+
+OBJECTIVE:
+To understand sales performance, revenue trends and customer activity.
+
+This dataset contains approximately 1.03 million records.
+
+I created five KPIs:
+
+1. Net Revenue — 18.86 million.
+2. Positive Sales — 20.48 million.
+3. Negative Adjustments — minus 1.62 million.
+4. Customer Identification Rate — 77.24%.
+5. Validated Invoices — 53,628.
+
+These KPIs help us understand overall sales and customer information.
+
+Now, let's look at the three charts.
+
+CHART 1 — Monthly Net Revenue Trend
+
+This chart shows how revenue changes every month.
+
+We can observe that revenue increased significantly in 2010, reaching approximately 9.08 million.
+
+This helps businesses understand their sales performance over time.
+
+CHART 2 — Top 5 Countries by Positive Sales
+
+This chart shows the countries generating the highest sales.
+
+The United Kingdom is the leading market, contributing approximately 17.41 million.
+
+The business recommendation is to maintain this strong market and explore opportunities in other countries.
+
+CHART 3 — Monthly Invoice Volume Trend
+
+This chart shows how invoice activity changes over time.
+
+Invoice volume declined by approximately 11.1% in 2011 compared with 2010.
+
+Management should investigate this decline and improve customer retention.
+
+==================================================
+
+3. DASHBOARD 2 — SUPPLY CHAIN ANALYTICS
+
+Our second dashboard is Supply Chain Analytics.
+
+BUSINESS DOMAIN:
+Logistics and Supply Chain Management.
+
+OBJECTIVE:
+To understand order delivery, shipping performance and delivery delays.
+
+The dataset contains 180,519 records and 53 columns.
+
+I created five KPIs:
+
+1. Total Orders — 65,752.
+2. Total Sales — 36.78 million.
+3. Late Delivery Rate — 54.82%.
+4. On-Time Delivery Rate — 17.83%.
+5. Average Shipping Delay — 0.57 days.
+
+These KPIs help us understand delivery and operational performance.
+
+Now, let's discuss the four charts.
+
+CHART 1 — Delivery Status Distribution
+
+This chart shows different delivery statuses.
+
+Out of 65,752 orders, 36,048 were delivered late.
+
+The late delivery rate is 54.82%.
+
+This indicates that delivery delays are a major business problem.
+
+CHART 2 — Late Delivery Rate by Shipping Mode
+
+This chart compares delivery delays across different shipping methods.
+
+It helps identify which shipping methods need improvement.
+
+CHART 3 — Revenue by Market
+
+This chart compares revenue across different geographical markets.
+
+It helps identify important markets and understand regional sales performance.
+
+CHART 4 — Late Order Revenue Exposure by Market
+
+This chart shows the revenue associated with late orders in different markets.
+
+Europe contributes approximately 5.37 million, followed by LATAM at 5.02 million.
+
+Management should focus on improving delivery performance in these markets.
+
+==================================================
+
+4. DASHBOARD 3 — CREDIT CARD FRAUD ANALYTICS
+
+Our third dashboard is Credit Card Fraud Analytics.
+
+BUSINESS DOMAIN:
+Banking and Financial Risk Management.
+
+OBJECTIVE:
+To identify fraudulent transactions and understand financial risk.
+
+The original dataset contains 284,807 transactions and 31 columns.
+
+I created five KPIs:
+
+1. Total Transactions — 283,726.
+2. Fraud Transactions — 473.
+3. Fraud Rate — 0.17%.
+4. Fraud Transaction Amount — 58,591.39.
+5. Average Fraud Transaction Amount — 123.87.
+
+These KPIs help us understand fraud frequency and financial impact.
+
+Now, let's look at the four charts.
+
+CHART 1 — Fraud vs Non-Fraud Transaction Distribution
+
+This chart compares fraudulent and legitimate transactions.
+
+There are 473 fraudulent transactions and 283,253 legitimate transactions.
+
+The fraud rate is approximately 0.17%.
+
+CHART 2 — Fraud vs Non-Fraud Transaction Amount
+
+This chart compares the total transaction amounts.
+
+It helps us understand the financial difference between fraudulent and legitimate transactions.
+
+CHART 3 — Fraud Rate by Transaction Amount Range
+
+This chart compares fraud rates across different transaction amount ranges.
+
+It helps identify transaction ranges that may require additional monitoring.
+
+CHART 4 — Fraudulent Transaction Amount by Elapsed Hour
+
+This chart shows fraudulent transaction amounts across different time intervals.
+
+It helps identify possible patterns in fraudulent activity.
+
+The recommendation is to improve fraud monitoring by considering transaction amounts, timing and other risk indicators.
+
+==================================================
+
+5. DASHBOARD 4 — BANK MARKETING ANALYTICS
+
+Our fourth dashboard is Bank Marketing Analytics.
+
+BUSINESS DOMAIN:
+Banking and Marketing Campaign Management.
+
+OBJECTIVE:
+To understand customer responses and improve marketing campaign performance.
+
+The dataset contains 45,211 records and 17 columns.
+
+I created five KPIs:
+
+1. Total Customers Contacted — 45,211.
+2. Subscribed Customers — 5,289.
+3. Subscription Rate — 11.70%.
+4. Total Campaign Contacts — 124,956.
+5. Average Call Duration — 258.16 seconds.
+
+These KPIs help us understand customer engagement and campaign effectiveness.
+
+Now, let's discuss the four charts.
+
+CHART 1 — Subscription Outcome Distribution
+
+This chart compares subscribed and non-subscribed customers.
+
+There are 5,289 subscribed customers.
+
+The overall subscription rate is 11.70%.
+
+CHART 2 — Subscription Rate by Contact Method
+
+This chart compares subscription rates across contact methods.
+
+Cellular has the highest subscription rate at 14.92%.
+
+This indicates that cellular contact performs better among the available methods.
+
+CHART 3 — Subscription Rate by Month
+
+This chart compares customer subscription rates across different months.
+
+March has the highest subscription rate at 51.99%.
+
+This suggests that campaign timing can influence customer responses.
+
+CHART 4 — Subscription Rate by Age Group
+
+This chart compares subscription rates across different age groups.
+
+Customers aged 60 and above have a subscription rate of 33.63%.
+
+This helps banks understand which customer groups respond more positively.
+
+The recommendation is to improve campaigns using customer segments, contact methods and campaign timing.
+
+==================================================
+
+6. DASHBOARD 5 — NEXUS 360 ENTERPRISE INTELLIGENCE
+
+Finally, we have the NEXUS 360 Enterprise Intelligence dashboard.
+
+This is our fifth and separate Power BI file.
+
+Unlike the previous dashboards, this dashboard combines important business information from all four domains.
+
+I created four KPIs:
+
+1. Retail Net Revenue — 18.86 million.
+2. Late Delivery Rate — 54.82%.
+3. Credit Card Fraud Rate — 0.17%.
+4. Bank Marketing Subscription Rate — 11.70%.
+
+These KPIs provide an overall view of business performance.
+
+Now, let's look at the four charts.
+
+CHART 1 — Monthly Net Revenue Trend
+
+This chart shows retail revenue performance over time.
+
+It helps management understand sales trends.
+
+CHART 2 — Delivery Status Distribution
+
+This chart shows supply chain delivery performance.
+
+It highlights the problem of late deliveries.
+
+CHART 3 — Fraud vs Non-Fraud Transaction Distribution
+
+This chart provides an overview of financial fraud risk.
+
+It helps management monitor fraudulent transactions.
+
+CHART 4 — Subscription Rate by Contact Method
+
+This chart shows the performance of different bank marketing contact methods.
+
+It helps management identify better-performing communication channels.
+
+The main advantage of this dashboard is that management can monitor four different business areas from one consolidated report.
+
+==================================================
+
+7. FINAL CONCLUSION
+
+To conclude, NEXUS 360 is an end-to-end data analytics project covering four different business domains.
+
+I developed five separate Power BI files containing:
+
+- Four individual domain dashboards.
+- One consolidated enterprise dashboard.
+- 24 KPI cards.
+- 19 analytical charts.
+
+Through this project, I gained practical experience in data cleaning, data validation, SQL, Python, Power BI, KPI development and business analysis.
+
+Most importantly, I learned how to convert raw data into meaningful business insights and recommendations.
+
+This project demonstrates how data analytics can help businesses improve performance, identify risks and make better decisions.
+
+Thank you for watching my presentation.
